@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>College Notes RAG Assistant</title>
+<link rel="stylesheet" href="/style.css">
+<header><b>✳</b> College Notes <span>RAG Assistant</span></header>
+<main>
+<aside>
+<h2>Library</h2>
+<form id="upload">
+<label class="file">Choose notes<input required name="file" type="file" accept=".pdf,.docx,.txt,.md,.markdown"></label>
+<input name="subject" placeholder="Subject (optional)" aria-label="Subject" maxlength="100">
+<button>Index notes</button>
+</form>
+<p id="status" role="status"></p>
+<div id="files"></div>
+</aside>
+<section>
+<div class="toolbar"><select id="scope" aria-label="Search scope"></select><button class="plain" id="clear">New chat</button></div>
+<div id="chat" aria-live="polite"></div>
+<form id="ask"><input id="question" required maxlength="2000" autocomplete="off" placeholder="Ask about your notes…" aria-label="Question"><button>Ask ↑</button></form>
+<small>Retrieved passages and questions are sent to your configured AI provider.</small>
+</section>
+</main>
+<script src="/app.js"></script>
+</html>
